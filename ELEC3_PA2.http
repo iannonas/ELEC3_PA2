@@ -1,0 +1,6 @@
+@ELEC3_PA2_HostAddress = http://localhost:5026
+
+GET {{ELEC3_PA2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
